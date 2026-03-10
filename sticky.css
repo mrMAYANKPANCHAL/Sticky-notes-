@@ -1,0 +1,62 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+}
+
+#addBtn{
+    display:block;
+    margin:20px auto;
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#notesContainer{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+/* NOTE CARD */
+
+.note{
+    width:220px;
+    min-height:200px;
+    padding:10px;
+    border-radius:10px;
+    position:relative;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+textarea{
+    width:100%;
+    height:130px;
+    border:none;
+    outline:none;
+    resize:none;
+    background:transparent;
+    font-size:14px;
+}
+
+/* DELETE BUTTON */
+
+.delete{
+    position:absolute;
+    top:5px;
+    right:8px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+/* COLOR PICKER */
+
+.color{
+    margin-top:10px;
+    width:100%;
+}
